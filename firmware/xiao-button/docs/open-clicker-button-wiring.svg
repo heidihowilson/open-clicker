@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1400" viewBox="0 0 1600 1400" role="img" aria-labelledby="title desc">
+  <title id="title">Open Clicker: XIAO nRF52840 one-switch wiring</title>
+  <desc id="desc">Component-side view, USB connector at the top. Connect D0, the top-left pad, to one Brown Kailh Choc electrical contact. Connect GND, the second pad down on the right, to the other contact. The switch is a simplified normally-open symbol, not an underside pin layout. Disconnect USB before wiring.</desc>
+  <style>
+    text { font-family: "DejaVu Sans", sans-serif; fill: #17232d; }
+    .heading { font-size: 42px; font-weight: 700; }
+    .label { font-size: 29px; font-weight: 700; }
+    .body { font-size: 26px; }
+    .small { font-size: 22px; }
+    .pin { font-size: 24px; }
+    .muted { fill: #53616c; }
+    .blue { fill: #0057b8; }
+    .wire { fill: none; stroke-width: 10; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <rect width="1600" height="1400" fill="#fff"/>
+  <text x="64" y="77" class="heading">Open Clicker · One-switch bench test</text>
+  <text x="64" y="122" class="body">Seeed XIAO nRF52840 + one Brown Kailh Choc switch</text>
+  <rect x="64" y="152" width="1472" height="64" rx="10" fill="#fff1ce" stroke="#986400" stroke-width="2"/>
+  <text x="90" y="194" class="label">Disconnect USB before wiring. Keep the second XIAO disconnected.</text>
+
+  <text x="360" y="266" class="label">Components face up</text>
+  <text x="493" y="298" class="small">USB at the top</text>
+  <!-- Seven pads on each side, in the official Seeed front-view order. -->
+  <rect x="380" y="342" width="400" height="482" rx="34" fill="#e9f0ed" stroke="#223c33" stroke-width="4"/>
+  <rect x="508" y="314" width="144" height="116" rx="13" fill="#c9d0d6" stroke="#53616c" stroke-width="3"/>
+  <rect x="525" y="325" width="110" height="30" rx="14" fill="#26343e"/>
+  <text x="580" y="401" text-anchor="middle" class="pin">USB-C</text>
+  <rect x="485" y="519" width="190" height="160" rx="12" fill="#fff" stroke="#98aaa0" stroke-width="2"/>
+  <text x="580" y="559" text-anchor="middle" class="label">Seeed</text>
+  <text x="580" y="600" text-anchor="middle" class="label">XIAO</text>
+  <text x="580" y="638" text-anchor="middle" class="body">nRF52840</text>
+  <text x="580" y="797" text-anchor="middle" class="small muted">Simplified board view</text>
+  <g fill="#d2b571" stroke="#675523" stroke-width="2">
+    <circle cx="400" cy="400" r="14"/><circle cx="400" cy="460" r="14"/>
+    <circle cx="400" cy="520" r="14"/><circle cx="400" cy="580" r="14"/>
+    <circle cx="400" cy="640" r="14"/><circle cx="400" cy="700" r="14"/>
+    <circle cx="400" cy="760" r="14"/>
+    <circle cx="760" cy="400" r="14"/><circle cx="760" cy="460" r="14"/>
+    <circle cx="760" cy="520" r="14"/><circle cx="760" cy="580" r="14"/>
+    <circle cx="760" cy="640" r="14"/><circle cx="760" cy="700" r="14"/>
+    <circle cx="760" cy="760" r="14"/>
+  </g>
+  <g class="pin">
+    <text x="431" y="408" font-weight="700" class="blue">D0</text>
+    <text x="431" y="468">D1</text><text x="431" y="528">D2</text>
+    <text x="431" y="588">D3</text><text x="431" y="648">D4</text>
+    <text x="431" y="708">D5</text><text x="431" y="768">D6</text>
+    <text x="729" y="408" text-anchor="end">5V</text>
+    <text x="729" y="468" text-anchor="end" font-weight="700">GND</text>
+    <text x="729" y="528" text-anchor="end">3V3</text>
+    <text x="729" y="588" text-anchor="end">D10</text>
+    <text x="729" y="648" text-anchor="end">D9</text>
+    <text x="729" y="708" text-anchor="end">D8</text>
+    <text x="729" y="768" text-anchor="end">D7</text>
+  </g>
+  <text x="70" y="330" class="label blue">D0 · top-left pad</text>
+  <text x="70" y="367" class="small blue">P0.02 = Arduino pin 0</text>
+  <text x="900" y="386" class="label">GND</text>
+  <text x="900" y="423" class="body">Second pad down on the right</text>
+
+  <!-- Direct two-wire circuit. Paths do not cross or touch other pads. -->
+  <path id="d0-wire" d="M400 400 H220 V880 H900 V650 H1090" class="wire" stroke="#0057b8"/>
+  <path id="ground-wire" d="M760 460 H1370 V650 H1240" class="wire" stroke="#20242a"/>
+  <circle cx="400" cy="400" r="19" fill="none" stroke="#0057b8" stroke-width="4"/>
+  <circle cx="760" cy="460" r="19" fill="none" stroke="#20242a" stroke-width="4"/>
+  <text x="324" y="920" class="body blue">Wire 1 · D0 to one electrical contact</text>
+  <text x="900" y="502" class="small">Wire 2 · GND to the other contact</text>
+
+  <!-- This is intentionally NOT a switch footprint or a physical underside view. -->
+  <rect x="990" y="545" width="325" height="207" rx="12" fill="none" stroke="#7d5a3c" stroke-width="3" stroke-dasharray="10 8"/>
+  <text x="1152" y="582" text-anchor="middle" class="label">Brown Choc</text>
+  <path d="M1090 650 L1210 604" fill="none" stroke="#20242a" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="1090" cy="650" r="11" fill="#fff" stroke="#0057b8" stroke-width="5"/>
+  <circle cx="1240" cy="650" r="11" fill="#fff" stroke="#20242a" stroke-width="5"/>
+  <text x="1044" y="641" class="label blue">A</text>
+  <text x="1265" y="641" class="label">B</text>
+  <text x="1152" y="714" text-anchor="middle" class="small">Normally open · no polarity</text>
+  <text x="960" y="792" class="small">Simplified two-contact symbol.</text>
+  <text x="960" y="823" class="small">Not the switch's underside layout.</text>
+
+  <line x1="64" y1="960" x2="1536" y2="960" stroke="#c9d0d6" stroke-width="2"/>
+  <text x="64" y="1007" class="label">Use the two metal electrical contacts, not the plastic mounting posts.</text>
+  <text x="64" y="1048" class="body">A and B identify the two contacts here. Either contact can connect to D0.</text>
+  <text x="64" y="1093" class="body">Use secure, insulated connections. Inspect them before restoring USB power.</text>
+  <text x="64" y="1134" class="body">Use USB power only. Leave 5V, 3V3, Reset, and battery connections unused.</text>
+  <text x="64" y="1175" class="body">No external resistor or diode is needed. The firmware uses an internal pull-up.</text>
+  <rect x="64" y="1205" width="1472" height="91" rx="10" fill="#eef3f7"/>
+  <text x="88" y="1243" class="body">No extra board is needed. A support board needs proper pins or headers.</text>
+  <text x="88" y="1277" class="body">Resting bare pads on a board does not make a connection.</text>
+  <text x="64" y="1338" class="small muted">Verified: Seeed front pinout + Seeed nRF52 Boards 1.1.13 variants. Not to scale.</text>
+  <text x="64" y="1373" class="small muted">Exact switch subtype and support-board fit are not confirmed. See the wiring notes.</text>
+</svg>
