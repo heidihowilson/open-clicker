@@ -1,0 +1,10 @@
+# SHA256 URL destination strip-components; Linux x86_64 only
+376428d7d45be640c00812a71612e1742edc2f5f9ee3742a2d6da7870e079588 https://github.com/arduino/arduino-cli/releases/download/v1.3.1/arduino-cli_1.3.1_Linux_64bit.tar.gz bin 0
+5243bd456e8b7a3328725e17e6c6efc9712662f5aa27b7dc807911aeb0e93071 https://files.seeedstudio.com/arduino/core/nRF52/Seeed_nRF52_Boards-1.1.13.tar.bz2 sketchbook/hardware/Seeeduino/nrf52 1
+bcd840f839d5bf49279638e9f67890b2ef3a7c9c7a9b25271e83ec4ff41d177a https://github.com/adafruit/arduino-board-index/releases/download/build-tools/gcc-arm-none-eabi-9-2019-q4-major-x86_64-linux.tar.bz2 tools/gcc 1
+253523d485c30bd7f0d7f307536aaa843e6e37af2a819c525c12e81173f1a09c https://files.seeedstudio.com/arduino/tools/res/CMSIS/CMSIS_5-5.7.0.tar.gz tools/cmsis-seeed 1
+62b514f3aaf37b5429ef703853bb46365fb91b4754c1916d085bf134004886e3 https://downloads.arduino.cc/tools/ctags-5.8-arduino11-pm-x86_64-pc-linux-gnu.tar.bz2 data/packages/builtin/tools/ctags/5.8-arduino11 1
+d82649741fd6cbe369d7fe22d290efd7e28e4d6fd0b81b7b1eabff43b495b5f8 https://downloads.arduino.cc/discovery/dfu-discovery/dfu-discovery_v0.1.2_Linux_64bit.tar.gz data/packages/builtin/tools/dfu-discovery/0.1.2 1
+6966f406e5b6e80d82a388706d6d9d8a63d46035d19d1e6b4fb1ebeaf7fea056 https://downloads.arduino.cc/discovery/mdns-discovery/mdns-discovery_v1.1.0_Linux_64bit.tar.gz data/packages/builtin/tools/mdns-discovery/1.1.0 1
+7a95d7386c66c0846fe4aa96b601e72783ae64f541eb2f5edb4fc9e69a04b6d3 https://downloads.arduino.cc/discovery/serial-discovery/serial-discovery_v1.5.2_Linux_64bit.tar.gz data/packages/builtin/tools/serial-discovery/1.5.2 1
+f1bc9680f2cff08688bc4ccbaf5e9be4ce38aa3f10d40a487a7704c04006f19b https://downloads.arduino.cc/monitor/serial-monitor/serial-monitor_v0.15.0_Linux_64bit.tar.gz data/packages/builtin/tools/serial-monitor/0.15.0 1
