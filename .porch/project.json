@@ -1,0 +1,27 @@
+{
+  "id": "open-clicker",
+  "name": "Open Clicker",
+  "summary": "Open hardware BLE TV remote and browser designer, with nRF52840 hardware and printable shells.",
+  "match": [
+    "open-clicker",
+    "open clicker",
+    "open remote",
+    "TV remote",
+    "nRF52840",
+    "Choc"
+  ],
+  "overseer": {
+    "tier": "work",
+    "brief": ".porch/OVERSEER.md"
+  },
+  "policy": {
+    "deploy": "approval",
+    "deployCommands": [
+      "\\bgit\\b(?:\\s+-\\S+(?:\\s+[^\\s;&|-]\\S*)?)*\\s+push\\b",
+      "\\bwrangler\\s+(deploy|publish|pages\\s+deploy)\\b",
+      "\\b(fly|flyctl)\\s+deploy\\b",
+      "\\b(npm|bun|pnpm|yarn|deno\\s+task)\\s+(run\\s+)?deploy\\b",
+      "scripts/[\\w.-]*deploy"
+    ]
+  }
+}
